@@ -37,10 +37,11 @@ export default function About() {
           </Tag>
         </p>
         <textarea
+          readOnly
           id="get-pano-id-code"
           className="mt-1 mb-3 w-full overflow-y-scroll p-2 rounded resize-none font-mono"
           style={{
-            height: 60,
+            height: 120,
             color: '#3ddc84',
             background: '#0a1d1a',
             fontSize: 12
@@ -124,8 +125,7 @@ export default function About() {
       </div>
 
       <p className="absolute bottom-0 w-full py-4 text-xs text-gray-600 border-t bg-white font-mono flex justify-between">
-        <span>Panoda - http://p.jsw.im</span>
-        <a href="//jisuowei.com" rel="noreferrer" target="_blank" className="text-blue-500">© jisuowei.com</a>
+        <span>Panoda - https://panoda.jsw.im</span>
       </p>
 
     </div>

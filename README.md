@@ -1,17 +1,18 @@
 # Panoda
 
-批量下载百度全景图片
+Batch download Baidu Panoramic images
 
-[https://panoda.jisuowei.com](https://panoda.jisuowei.com) or short [http://p.jsw.im](http://p.jsw.im)
+[https://panoda.jsw.im](https://panoda.jsw.im)
+
+## Develop
+
+```sh
+# Install (with Node v16)
+yarn
 
 # Start
-
-```
 yarn start
-```
 
 # Build
-
-```
 yarn build
 ```

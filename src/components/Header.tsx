@@ -21,7 +21,7 @@ export default function Header() {
             <Tooltip content="GitHub">
               <AnchorButton
                 icon="git-repo"
-                href="https://github.com/Chisw/Panoda"
+                href="https://github.com/Chisw/panoda.jsw.im"
                 target="_blank" 
               />
             </Tooltip>

@@ -127,7 +127,7 @@ export default function Setting() {
               <div className="px-4 py-2">
                 <code className="text-xs text-gray-900">
                   Artist: 'map.baidu.com'<br />
-                  Software: 'Panoda - panoda.jisuowei.com'<br />
+                  Software: 'Panoda - panoda.jsw.im'<br />
                   DateTime: [generated datetime]<br />
                   ImageDescription: [pano id]-[roadname]<br />
                   DateTimeOriginal: [pano date]<br />
